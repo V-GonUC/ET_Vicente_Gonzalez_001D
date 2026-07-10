@@ -49,8 +49,8 @@ def validar_stock(stock):
     
 
 
-def leer_opcion(opcion):
-    while opcion != 6:
+def leer_opcion():
+    while True:
         try:
             opcion = int(input("Ingrese una opcion: "))
         except ValueError:
@@ -100,12 +100,11 @@ def main():
     }
     
     menu()
-    opcion = 0
-    leer_opcion (opcion)
+
+    leer_opcion ()
     
     if leer_opcion == 1:
         while True:
-
             nombre_plataforma = input("Ingrese el nombre de una plataforma: ").lower
             validar_plataforma
             if validar_plataforma == True:
