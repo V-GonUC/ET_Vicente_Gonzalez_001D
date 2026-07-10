@@ -55,7 +55,7 @@ def leer_opcion(opcion):
             opcion = int(input("Ingrese una opcion: "))
         except ValueError:
             print("Error: Ingrese solo números enteros.")
-        if opcion >=1 or opcion >=6:
+        if opcion >=1 or opcion <=6:
             return opcion
         else: 
             print("Debe seleccionar una opción válida")
@@ -102,7 +102,8 @@ def main():
     menu()
     opcion = 0
     leer_opcion (opcion)
-    if opcion == 1:
+    
+    if leer_opcion == 1:
         while True:
 
             nombre_plataforma = input("Ingrese el nombre de una plataforma: ").lower
