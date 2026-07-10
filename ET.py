@@ -55,10 +55,11 @@ def leer_opcion():
             opcion = int(input("Ingrese una opcion: "))
         except ValueError:
             print("Error: Ingrese solo números enteros.")
-        if opcion >=1 or opcion <=6:
-            return opcion
-        else: 
-            print("Debe seleccionar una opción válida")
+        else:
+            if opcion >=1 or opcion <=6:
+                return opcion
+            else: 
+                print("Debe seleccionar una opción válida")
 
 def menu():
     print("""========== MENÚ PRINCIPAL ==========
