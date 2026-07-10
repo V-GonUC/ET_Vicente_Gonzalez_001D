@@ -1,16 +1,3 @@
-print("hola")
-
-inventario = {
-    'G001': [9990, 7],
-    'G002': [19990, 0],
-    'G003': [42990, 3],
-    'G004': [14990, 5],
-    'G005': [17990, 9],
-    'G006': [39990, 2],
-    }
-    
-for x in (inventario):
-    print(x)(inventario)
 
 def validar_titulo(nombre_titulo):
     if nombre_titulo.strip != "":
