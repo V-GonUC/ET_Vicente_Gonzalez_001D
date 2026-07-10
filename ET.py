@@ -1,3 +1,17 @@
+print("hola")
+
+inventario = {
+    'G001': [9990, 7],
+    'G002': [19990, 0],
+    'G003': [42990, 3],
+    'G004': [14990, 5],
+    'G005': [17990, 9],
+    'G006': [39990, 2],
+    }
+    
+for x in (inventario):
+    print(x)(inventario)
+
 def validar_titulo(nombre_titulo):
     if nombre_titulo.strip != "":
         return True
@@ -48,11 +62,16 @@ def validar_stock(stock):
     
 
 
-
-
-
-
-
+def leer_opcion(opcion):
+    while True:
+        try:
+            opcion = int(input("Ingrese una opcion: "))
+        except ValueError:
+            print("Error: Ingrese solo números enteros.")
+        if opcion >=1 or opcion >=6:
+            return opcion
+        else: 
+            print("Debe seleccionar una opción válida")
 
 def menu():
     print("""========== MENÚ PRINCIPAL ==========
@@ -64,30 +83,26 @@ def menu():
 6. Salir
 =====================================""")
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+def stock_por_plataforma(juegos, inventario,nombre_plataforma):
+    nombre_plataforma = input("Ingrese el nombre de una plataforma: ").lower
+    for plataforma in range (len(juegos)):
+        if plataforma (juegos)[1].lower == nombre_plataforma.lower:
+            print(inventario)
 
 
 def main():
+    inventario = {
+    'G001': [9990, 7],
+    'G002': [19990, 0],
+    'G003': [42990, 3],
+    'G004': [14990, 5],
+    'G005': [17990, 9],
+    'G006': [39990, 2],
+    }
+    
+    for x in range (len(inventario)):
+        return x in (inventario)[1]
+
 
     juegos ={
     'G001': ['Eclipse Runner', 'PC', 'accion', 'T', True, 'NovaStudio'],
@@ -98,14 +113,8 @@ def main():
     'G006': ['Shadow Tactics', 'Xbox', 'estrategia', 'M', False, 'IronGate'],
     }
 
-    inventario = {
-    'G001': [9990, 7],
-    'G002': [19990, 0],
-    'G003': [42990, 3],
-    'G004': [14990, 5],
-    'G005': [17990, 9],
-    'G006': [39990, 2],
-    }
+    
 
 
-
+main()
+ 
