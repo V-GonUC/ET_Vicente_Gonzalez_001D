@@ -50,7 +50,7 @@ def validar_stock(stock):
 
 
 def leer_opcion(opcion):
-    while True:
+    while opcion != 6:
         try:
             opcion = int(input("Ingrese una opcion: "))
         except ValueError:
@@ -70,11 +70,14 @@ def menu():
 6. Salir
 =====================================""")
 
-def stock_por_plataforma(juegos, inventario,nombre_plataforma):
+def stock_plataforma(juegos, inventario,nombre_plataforma):
     nombre_plataforma = input("Ingrese el nombre de una plataforma: ").lower
     for plataforma in range (len(juegos)):
         if plataforma (juegos)[1].lower == nombre_plataforma.lower:
-            print(inventario)
+            total_acumulado = total_acumulado + inventario[1] + juegos[1]
+            print(f"El total acumulado es de: {total_acumulado}")
+        else:
+            print("Esa plataforma no existe.")
 
 
 def main():
@@ -87,10 +90,6 @@ def main():
     'G006': [39990, 2],
     }
     
-    for x in range (len(inventario)):
-        return x in (inventario)[1]
-
-
     juegos ={
     'G001': ['Eclipse Runner', 'PC', 'accion', 'T', True, 'NovaStudio'],
     'G002': ['Puzzle Atlas', 'Switch', 'puzzle', 'E', False, 'BrightWorks'],
@@ -99,6 +98,20 @@ def main():
     'G005': ['Mystic Farm', 'Switch', 'simulacion', 'E', False, 'GreenSeed'],
     'G006': ['Shadow Tactics', 'Xbox', 'estrategia', 'M', False, 'IronGate'],
     }
+    
+    menu()
+    opcion = 0
+    leer_opcion (opcion)
+    if opcion == 1:
+        while True:
+
+            nombre_plataforma = input("Ingrese el nombre de una plataforma: ").lower
+            validar_plataforma
+            if validar_plataforma == True:
+                stock_plataforma(juegos, inventario,nombre_plataforma)
+                break
+            else:
+                print("Error: Nombre de plataforma inválido.")
 
     
 
