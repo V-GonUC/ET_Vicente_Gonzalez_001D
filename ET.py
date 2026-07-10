@@ -1,4 +1,24 @@
 
+
+def main():
+    inventario = {
+    'G001': [9990, 7],
+    'G002': [19990, 0],
+    'G003': [42990, 3],
+    'G004': [14990, 5],
+    'G005': [17990, 9],
+    'G006': [39990, 2],
+    }
+    
+    juegos ={
+    'G001': ['Eclipse Runner', 'PC', 'accion', 'T', True, 'NovaStudio'],
+    'G002': ['Puzzle Atlas', 'Switch', 'puzzle', 'E', False, 'BrightWorks'],
+    'G003': ['Sky Legends', 'PS5', 'aventura', 'T', True, 'OrionGames'],
+    'G004': ['Racing Pulse', 'PC', 'carreras', 'E', True, 'VelocityLab'],
+    'G005': ['Mystic Farm', 'Switch', 'simulacion', 'E', False, 'GreenSeed'],
+    'G006': ['Shadow Tactics', 'Xbox', 'estrategia', 'M', False, 'IronGate'],
+    }
+    
 def validar_titulo(nombre_titulo):
     if nombre_titulo.strip != "":
         return True
@@ -48,7 +68,6 @@ def validar_stock(stock):
         return False
     
 
-
 def leer_opcion():
     while True:
         try:
@@ -80,26 +99,6 @@ def stock_plataforma(juegos, inventario,nombre_plataforma):
         else:
             print("Esa plataforma no existe.")
 
-
-def main():
-    inventario = {
-    'G001': [9990, 7],
-    'G002': [19990, 0],
-    'G003': [42990, 3],
-    'G004': [14990, 5],
-    'G005': [17990, 9],
-    'G006': [39990, 2],
-    }
-    
-    juegos ={
-    'G001': ['Eclipse Runner', 'PC', 'accion', 'T', True, 'NovaStudio'],
-    'G002': ['Puzzle Atlas', 'Switch', 'puzzle', 'E', False, 'BrightWorks'],
-    'G003': ['Sky Legends', 'PS5', 'aventura', 'T', True, 'OrionGames'],
-    'G004': ['Racing Pulse', 'PC', 'carreras', 'E', True, 'VelocityLab'],
-    'G005': ['Mystic Farm', 'Switch', 'simulacion', 'E', False, 'GreenSeed'],
-    'G006': ['Shadow Tactics', 'Xbox', 'estrategia', 'M', False, 'IronGate'],
-    }
-    
     menu()
 
     leer_opcion ()
@@ -114,7 +113,10 @@ def main():
             else:
                 print("Error: Nombre de plataforma inválido.")
 
-    
+    elif leer_opcion == 2:
+        precio_min=int(input("Ingrese un precio minímo: "))
+        precio_max=int(input("Ingrese un precio máximo"))
+        
 
 
 main()
